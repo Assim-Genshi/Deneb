@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>colors</key>
+	<array>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/assimgenshi/Documents/2.coding project/cu/cu/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameCyberBlue</string>
+			<key>relativePath</key>
+			<string>./colors/AccentColors/Cyber Blue.colorset</string>
+			<key>swiftSymbol</key>
+			<string>cyberBlue</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/assimgenshi/Documents/2.coding project/cu/cu/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameEmberRed</string>
+			<key>relativePath</key>
+			<string>./colors/AccentColors/Ember Red.colorset</string>
+			<key>swiftSymbol</key>
+			<string>emberRed</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/assimgenshi/Documents/2.coding project/cu/cu/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameGoldDust</string>
+			<key>relativePath</key>
+			<string>./colors/AccentColors/Gold Dust .colorset</string>
+			<key>swiftSymbol</key>
+			<string>goldDust</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/assimgenshi/Documents/2.coding project/cu/cu/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameNeonOrange</string>
+			<key>relativePath</key>
+			<string>./colors/AccentColors/Neon Orange.colorset</string>
+			<key>swiftSymbol</key>
+			<string>neonOrange</string>
+		</dict>
+		<dict>
+			<key>catalogPath</key>
+			<string>/Users/assimgenshi/Documents/2.coding project/cu/cu/Assets.xcassets</string>
+			<key>objcSymbol</key>
+			<string>ACColorNameRoseQuartz</string>
+			<key>relativePath</key>
+			<string>./colors/AccentColors/Rose Quartz.colorset</string>
+			<key>swiftSymbol</key>
+			<string>roseQuartz</string>
+		</dict>
+	</array>
+	<key>images</key>
+	<array/>
+	<key>symbols</key>
+	<array/>
+</dict>
+</plist>

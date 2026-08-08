@@ -1,0 +1,228 @@
+{
+  "" : {
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cu-master.dia",
+    "emit-module-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cu-master-emit-module.d",
+    "emit-module-diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cu-master-emit-module.dia",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cu-master.swiftdeps"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/ContentView.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/cuApp.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/AccentColorManager.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/AccentColorPreset.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/AppearanceMode.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/AccentColorPicker.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/AppearanceSettingsView.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/AppearanceThumbnailView.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/PreferencesSettingRow.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/PreferencesView.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/PreferencesWindowController.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/ThemeManager.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/RecordingToolbarStyles.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarCaptureAreaToggle.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarIconButton.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarMicToggleButton.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarOptionsMenu.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarSystemAudioToggleButton.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/RecordingToolbarState.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/RecordingToolbarView.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView~partial.swiftmodule"
+  },
+  "/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/RecordingToolbarWindow.swift" : {
+    "const-values" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.swiftconstvalues",
+    "dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.d",
+    "diagnostics" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.dia",
+    "index-unit-output-path" : "/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.o",
+    "llvm-bc" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.bc",
+    "object" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.o",
+    "swift-dependencies" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.swiftdeps",
+    "swiftmodule" : "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow~partial.swiftmodule"
+  }
+}

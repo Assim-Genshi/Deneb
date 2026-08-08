@@ -1,0 +1,36 @@
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/PreferencesWindowController.swift":
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.d"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.dia"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesWindowController.swiftconstvalues"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/ThemeManager.swift":
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.d"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ThemeManager.swiftconstvalues"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/PreferencesView.swift":
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.swiftconstvalues"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.dia"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.swiftdeps"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.o"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesView.d"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/RecordingToolbarStyles.swift":
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.dia"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.swiftdeps"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.d"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarStyles.swiftconstvalues"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarCaptureAreaToggle.swift":
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.swiftconstvalues"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.d"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.o"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.dia"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarCaptureAreaToggle.swiftdeps"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/AppearanceMode.swift":
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.dia"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.swiftconstvalues"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.d"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceMode.o"

@@ -1,0 +1,36 @@
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/PreferencesSettingRow.swift":
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.d"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.swiftconstvalues"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/PreferencesSettingRow.swiftdeps"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/AppearanceThumbnailView.swift":
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.swiftdeps"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.swiftconstvalues"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceThumbnailView.d"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/AccentColorPicker.swift":
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.d"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.swiftconstvalues"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.dia"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPicker.o"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/Components/AppearanceSettingsView.swift":
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.d"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.o"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AppearanceSettingsView.swiftconstvalues"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/AccentColorManager.swift":
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.dia"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.swiftdeps"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.d"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.swiftconstvalues"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorManager.o"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Preferences/AccentColorPreset.swift":
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.d"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.dia"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.swiftdeps"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.swiftconstvalues"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/AccentColorPreset.o"

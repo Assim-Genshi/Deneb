@@ -1,0 +1,30 @@
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/RecordingToolbarState.swift":
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.swiftdeps"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.o"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.d"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarState.swiftconstvalues"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarSystemAudioToggleButton.swift":
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.swiftdeps"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.swiftconstvalues"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.d"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarSystemAudioToggleButton.dia"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarOptionsMenu.swift":
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.d"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.o"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarOptionsMenu.swiftconstvalues"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarIconButton.swift":
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.d"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.swiftdeps"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.swiftconstvalues"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarIconButton.o"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/Components/ToolbarMicToggleButton.swift":
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.o"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.swiftconstvalues"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ToolbarMicToggleButton.d"

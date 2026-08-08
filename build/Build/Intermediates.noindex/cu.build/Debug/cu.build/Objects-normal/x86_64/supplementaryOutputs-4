@@ -1,0 +1,30 @@
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/RecordingToolbarWindow.swift":
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.o"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.swiftconstvalues"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.d"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarWindow.dia"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/ContentView.swift":
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.swiftconstvalues"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.o"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/ContentView.d"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/Toolbar/RecordingToolbarView.swift":
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.swiftconstvalues"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.dia"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.d"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.swiftdeps"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/RecordingToolbarView.o"
+"/Users/assimgenshi/Documents/2.coding project/cu/cu/cuApp.swift":
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.swiftconstvalues"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.d"
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.swiftdeps"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.dia"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/cuApp.o"
+"/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/DerivedSources/GeneratedAssetSymbols.swift":
+  swift-dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftdeps"
+  object: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.o"
+  diagnostics: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.dia"
+  const-values: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.swiftconstvalues"
+  dependencies: "/Users/assimgenshi/Documents/2.coding project/cu/build/Build/Intermediates.noindex/cu.build/Debug/cu.build/Objects-normal/x86_64/GeneratedAssetSymbols.d"
