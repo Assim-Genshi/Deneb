@@ -3,10 +3,10 @@
 //  cu
 //
 
-import Foundation
-import Combine
-import SwiftUI
 import AVFoundation
+import Combine
+import Foundation
+import SwiftUI
 
 public enum RecordingCaptureMode: String, CaseIterable, Identifiable {
   case area
@@ -78,7 +78,18 @@ public final class RecordingToolbarState: ObservableObject {
   @Published public var highlightClicks: Bool = false
   @Published public var showKeystrokes: Bool = false
   @Published public var dimNonSelectedArea: Bool = true
+
+  // Live recording state
   @Published public var isRecording: Bool = false
+  @Published public var isPaused: Bool = false
+  @Published public var elapsedTime: TimeInterval = 0
+
+  public var formattedElapsedTime: String {
+    let totalSeconds = Int(elapsedTime)
+    let minutes = totalSeconds / 60
+    let seconds = totalSeconds % 60
+    return String(format: "%02d:%02d", minutes, seconds)
+  }
 
   public var onCaptureModeChanged: ((RecordingCaptureMode) -> Void)?
 

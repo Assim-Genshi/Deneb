@@ -47,7 +47,7 @@ struct AppearanceSettingsView: View {
                 VStack(alignment: .leading, spacing: 12) {
                     Text("Components using exported cuAccentColor()")
                         .font(.caption)
-                        .foregroundColor(.secondary)
+                        .foregroundColor(.secondaryContent)
 
                     HStack(spacing: 16) {
                         // Sample active toolbar button
@@ -75,11 +75,11 @@ struct AppearanceSettingsView: View {
                                 .frame(width: 8, height: 8)
                             Text("Preset: \(accentManager.activePreset.displayName)")
                                 .font(.system(size: 12, weight: .semibold))
-                                .foregroundColor(.primary)
+                                .foregroundColor(.content)
                         }
                         .padding(.horizontal, 12)
                         .padding(.vertical, 8)
-                        .background(Color.primary.opacity(0.06))
+                        .background(Color.content.opacity(0.06))
                         .clipShape(Capsule())
 
                         Spacer()

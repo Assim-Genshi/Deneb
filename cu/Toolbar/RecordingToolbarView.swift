@@ -2,12 +2,11 @@
 //  RecordingToolbarView.swift
 //  cu
 //
-//  Pre-record toolbar with capture controls, audio toggles, options menu, and cancel/record buttons
-//  Custom visual container constructed inside SwiftUI using NSVisualEffectView
+//  Pre-record & active recording toolbar states matching Screen Studio aesthetics
 //
 
-import SwiftUI
 import AppKit
+import SwiftUI
 
 // MARK: - NSVisualEffectView Representable
 
@@ -47,12 +46,28 @@ struct ToolbarDragHandle: View {
         Circle().frame(width: 2.5, height: 2.5)
       }
     }
-    .foregroundColor(.primary.opacity(isHovered ? 0.75 : 0.4))
+    .foregroundStyle(.content.opacity(isHovered ? 0.75 : 0.4))
     .padding(.horizontal, 4)
     .frame(height: ToolbarConstants.iconButtonSize)
     .contentShape(Rectangle())
     .onHover { isHovered = $0 }
     .help("Drag to move toolbar")
+  }
+}
+
+// MARK: - Pulsing Red Dot Indicator
+
+struct PulsingRedDot: View {
+  @State private var isPulsing = false
+
+  var body: some View {
+    Circle()
+      .fill(Color.red)
+      .frame(width: 9, height: 9)
+      .scaleEffect(isPulsing ? 1.25 : 0.9)
+      .opacity(isPulsing ? 1.0 : 0.5)
+      .animation(.easeInOut(duration: 0.8).repeatForever(autoreverses: true), value: isPulsing)
+      .onAppear { isPulsing = true }
   }
 }
 
@@ -66,40 +81,37 @@ struct RecordingToolbarView: View {
 
   var body: some View {
     HStack(spacing: ToolbarConstants.itemSpacing) {
-      // Drag handle at the start of toolbar (6 dots in 2 columns of 3)
+      // Drag handle at the start of toolbar
       ToolbarDragHandle()
 
-      // Capture mode toggle (Area / Fullscreen / Window)
-      ToolbarCaptureAreaToggle(state: state)
-
-      RecordingToolbarDivider()
-
-      // Audio quick controls
-      HStack(spacing: ToolbarConstants.groupSpacing) {
-        ToolbarMicToggleButton(state: state)
-        ToolbarSystemAudioToggleButton(state: state)
-      }
-
-      RecordingToolbarDivider()
-
-      // Options menu (gearshape symbol only)
-      ToolbarOptionsMenu(state: state)
-
-      RecordingToolbarDivider()
-
-      // Action buttons: Cancel (left) & Record (right) text buttons
-      HStack(spacing: 6) {
-        Button(action: onCancel) {
-          Text("Cancel")
+      Group {
+        if state.isRecording {
+          // MARK: - Active Recording HUD State
+          activeRecordingContent
+            .transition(
+              .asymmetric(
+                insertion: .opacity
+                  .combined(with: .scale(scale: 0.95, anchor: .center))
+                  .animation(.smooth(duration: 0.35)),
+                removal: .opacity
+                  .combined(with: .scale(scale: 0.95, anchor: .center))
+                  .animation(.smooth(duration: 0.2))
+              )
+            )
+        } else {
+          // MARK: - Pre-Recording Configuration State
+          preRecordingContent
+            .transition(
+              .asymmetric(
+                insertion: .opacity
+                  .combined(with: .scale(scale: 0.95, anchor: .center))
+                  .animation(.smooth(duration: 0.35)),
+                removal: .opacity
+                  .combined(with: .scale(scale: 0.95, anchor: .center))
+                  .animation(.smooth(duration: 0.2))
+              )
+            )
         }
-        .buttonStyle(CancelButtonStyle())
-
-        Button(action: onRecord) {
-          HStack(spacing: 6) {
-            Text("Start Recording")
-          }
-        }
-        .buttonStyle(RecordButtonStyle())
       }
     }
     .padding(.horizontal, ToolbarConstants.horizontalPadding)
@@ -118,6 +130,92 @@ struct RecordingToolbarView: View {
     .clipShape(RoundedRectangle(cornerRadius: ToolbarConstants.toolbarCornerRadius, style: .continuous))
     .shadow(color: Color.black.opacity(0.4), radius: 6, x: 0, y: 0)
     .padding(16) // Outer canvas padding for shadow rendering inside borderless NSPanel
+    .animation(ToolbarConstants.stateTransitionAnimation, value: state.isRecording)
+  }
+
+  // MARK: - Active Recording Content
+
+  @ViewBuilder
+  private var activeRecordingContent: some View {
+    HStack(spacing: ToolbarConstants.itemSpacing) {
+      HStack(spacing: 8) {
+        PulsingRedDot()
+
+        Text(state.formattedElapsedTime)
+          .font(.system(size: 14, weight: .bold, design: .monospaced))
+          .foregroundStyle(.content)
+          .contentTransition(.numericText())
+          .animation(.snappy, value: state.formattedElapsedTime)
+      }
+      .padding(.horizontal, 10)
+      .frame(height: ToolbarConstants.iconButtonSize)
+      .surfaceStyle(cornerRadius: ToolbarConstants.buttonCornerRadius)
+
+      RecordingToolbarDivider()
+
+      // Pause / Resume toggle button
+      Button {
+        RecordingCoordinator.shared.togglePauseResume()
+      } label: {
+        ToolbarIconButtonLabel(
+          systemName: state.isPaused ? "play.fill" : "pause.fill",
+          isHovered: false,
+          isActive: state.isPaused
+        )
+      }
+      .buttonStyle(ToolbarScaleButtonStyle())
+      .help(state.isPaused ? "Resume Recording" : "Pause Recording")
+
+      RecordingToolbarDivider()
+
+      // Stop Recording Button
+      Button {
+        RecordingCoordinator.shared.stopRecording()
+      } label: {
+        HStack(spacing: 6) {
+          Image(systemName: "square.fill")
+            .font(.system(size: 10, weight: .bold))
+          Text("Stop Recording")
+        }
+      }
+      .buttonStyle(StopButtonStyle())
+    }
+  }
+
+  // MARK: - Pre-Recording Content
+
+  @ViewBuilder
+  private var preRecordingContent: some View {
+    HStack(spacing: ToolbarConstants.itemSpacing) {
+      ToolbarCaptureAreaToggle(state: state)
+
+      RecordingToolbarDivider()
+
+      HStack(spacing: ToolbarConstants.groupSpacing) {
+        ToolbarMicToggleButton(state: state)
+        ToolbarSystemAudioToggleButton(state: state)
+      }
+
+      RecordingToolbarDivider()
+
+      ToolbarOptionsMenu(state: state)
+
+      RecordingToolbarDivider()
+
+      HStack(spacing: 6) {
+        Button(action: onCancel) {
+          Text("Cancel")
+        }
+        .buttonStyle(CancelButtonStyle())
+
+        Button(action: onRecord) {
+          HStack(spacing: 6) {
+            Text("Start Recording")
+          }
+        }
+        .buttonStyle(RecordButtonStyle())
+      }
+    }
   }
 }
 

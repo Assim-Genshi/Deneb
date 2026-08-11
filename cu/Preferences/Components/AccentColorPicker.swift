@@ -35,7 +35,7 @@ struct AccentColorCard: View {
                         }
                         .padding(.horizontal, 6)
                         .padding(.vertical, 4)
-                        .background(Color.primary.opacity(0.04))
+                        .background(Color.content.opacity(0.04))
 
                         // Large vibrant color bubble
                         ZStack {
@@ -61,7 +61,7 @@ struct AccentColorCard: View {
 
                     // Glowing selection border
                     RoundedRectangle(cornerRadius: 10, style: .continuous)
-                        .stroke(isSelected ? preset.fallbackColor : Color.primary.opacity(isHovered ? 0.2 : 0.08), lineWidth: isSelected ? 2.5 : 1)
+                        .stroke(isSelected ? preset.fallbackColor : Color.content.opacity(isHovered ? 0.2 : 0.08), lineWidth: isSelected ? 2.5 : 1)
 
                     if isSelected {
                         // Selection checkmark badge
@@ -85,7 +85,7 @@ struct AccentColorCard: View {
                 // Label
                 Text(preset.displayName)
                     .font(.system(size: 11, weight: isSelected ? .semibold : .regular))
-                    .foregroundColor(isSelected ? preset.fallbackColor : .primary)
+                    .foregroundColor(isSelected ? preset.fallbackColor : .content)
             }
         }
         .buttonStyle(.plain)

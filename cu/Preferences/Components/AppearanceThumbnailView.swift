@@ -36,7 +36,7 @@ struct AppearanceThumbnailView: View {
 
                 Text(mode.displayName)
                     .font(.system(size: 11, weight: isSelected ? .medium : .regular))
-                    .foregroundColor(isSelected ? cuAccentColor() : .primary)
+                    .foregroundColor(isSelected ? cuAccentColor() : .content)
             }
         }
         .buttonStyle(.plain)

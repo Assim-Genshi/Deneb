@@ -75,8 +75,14 @@ struct ToolbarMicToggleButton: View {
   }
 
   private func loadMicrophones() {
+    let deviceTypes: [AVCaptureDevice.DeviceType]
+    if #available(macOS 14.0, *) {
+      deviceTypes = [.microphone, .external]
+    } else {
+      deviceTypes = [.builtInMicrophone, .externalUnknown]
+    }
     let session = AVCaptureDevice.DiscoverySession(
-      deviceTypes: [.builtInMicrophone, .externalUnknown],
+      deviceTypes: deviceTypes,
       mediaType: .audio,
       position: .unspecified
     )

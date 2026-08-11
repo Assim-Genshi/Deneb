@@ -171,12 +171,12 @@ struct AboutSettingsView: View {
                     .font(.system(size: 22, weight: .bold))
                 Text("Version 1.0.0 (Build 1)")
                     .font(.caption)
-                    .foregroundColor(.secondary)
+                    .foregroundColor(.secondaryContent)
             }
 
             Text("Minimalist High-Performance Recording Toolbar & Screen Studio Alternative for macOS.")
                 .font(.system(size: 12))
-                .foregroundColor(.secondary)
+                .foregroundColor(Color.secondaryContent)
                 .multilineTextAlignment(.center)
                 .padding(.horizontal, 40)
 

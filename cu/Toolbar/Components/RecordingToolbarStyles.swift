@@ -25,6 +25,9 @@ enum ToolbarConstants {
   static let springAnimation: Animation = .spring(response: 0.25, dampingFraction: 0.7)
   static let hoverScale: CGFloat = 1.04
   static let pressScale: CGFloat = 0.94
+
+  // Dedicated smooth animation for recording state transitions (no bounce)
+  static let stateTransitionAnimation: Animation = .smooth(duration: 0.4)
 }
 
 // MARK: - Toolbar Divider
@@ -32,7 +35,7 @@ enum ToolbarConstants {
 struct RecordingToolbarDivider: View {
   var body: some View {
     Rectangle()
-      .fill(Color.primary.opacity(0.12))
+      .fill(Color.content.opacity(0.12))
       .frame(width: 1, height: ToolbarConstants.dividerHeight)
       .padding(.horizontal, 2)
   }
@@ -85,22 +88,22 @@ struct ToolbarIconButtonLabel: View {
 
   private var resolvedBgColor: Color {
     if isActive {
-      return Color.white // Clean white active background for all toolbar icon buttons
+      return Color.white
     }
-    return Color.clear // Transparent background when inactive; no background color change on hover
+    return Color.clear
   }
 
   private var resolvedFgColor: Color {
     if isActive {
-      return accentManager.currentColor // Dynamic accent color icon when active
+      return accentManager.currentColor
     }
-    return Color.primary.opacity(isHovered ? 1.0 : 0.6) // Only icon opacity changes on hover
+    return Color.content.opacity(isHovered ? 1.0 : 0.6)
   }
 
   var body: some View {
     Image(systemName: systemName)
       .font(.system(size: iconSize, weight: .semibold))
-      .foregroundColor(resolvedFgColor)
+      .foregroundStyle(resolvedFgColor)
       .symbolReplaceTransition()
       .animation(ToolbarConstants.springAnimation, value: systemName)
       .animation(ToolbarConstants.springAnimation, value: isHovered)
@@ -120,20 +123,69 @@ struct ToolbarIconButtonLabel: View {
 // MARK: - Record Button Style
 
 struct RecordButtonStyle: ButtonStyle {
-  @ObservedObject var accentManager = AccentColorManager.shared
+  var cornerRadius: CGFloat = ToolbarConstants.buttonCornerRadius
+  @ObservedObject private var accentManager = AccentColorManager.shared
   @State private var isHovered = false
 
   func makeBody(configuration: Configuration) -> some View {
     configuration.label
       .font(.system(size: 13, weight: .bold))
-      .foregroundColor(.white)
+      .foregroundStyle(.white)
+      .padding(.horizontal, 14)
+      .frame(height: ToolbarConstants.iconButtonSize)
+      .background(accentManager.currentColor)
+      .clipShape(RoundedRectangle(cornerRadius: cornerRadius, style: .continuous))
+      .overlay(
+        RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
+          .fill(
+            LinearGradient(
+              colors: [
+                Color.white.opacity(0.35),
+                Color.clear
+              ],
+              startPoint: .top,
+              endPoint: .bottom
+            )
+          )
+          .overlay(
+            RoundedRectangle(cornerRadius: cornerRadius, style: .continuous)
+              .strokeBorder(
+                LinearGradient(
+                  colors: [
+                    Color.white.opacity(0.3),
+                    Color.white.opacity(0.05)
+                  ],
+                  startPoint: .top,
+                  endPoint: .bottom
+                ),
+                lineWidth: 1
+              )
+          )
+          .allowsHitTesting(false)
+      )
+      .scaleEffect(configuration.isPressed ? GlobalConstants.pressScale : (isHovered ? GlobalConstants.hoverScale : 1.0))
+      .animation(GlobalConstants.springAnimation, value: configuration.isPressed)
+      .animation(GlobalConstants.springAnimation, value: isHovered)
+      .onHover { isHovered = $0 }
+  }
+}
+
+// MARK: - Stop Button Style
+
+struct StopButtonStyle: ButtonStyle {
+  @State private var isHovered = false
+
+  func makeBody(configuration: Configuration) -> some View {
+    configuration.label
+      .font(.system(size: 13, weight: .bold))
+      .foregroundStyle(.white)
       .padding(.horizontal, 14)
       .frame(height: ToolbarConstants.iconButtonSize)
       .background(
-        accentManager.currentColor
+        Color.red
       )
       .clipShape(RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous))
-      .shadow(color: .primary.opacity(0.35), radius: 5, x: 0, y: 2)
+      .shadow(color: Color.red.opacity(0.4), radius: 5, x: 0, y: 2)
       .scaleEffect(configuration.isPressed ? ToolbarConstants.pressScale : (isHovered ? ToolbarConstants.hoverScale : 1.0))
       .animation(ToolbarConstants.springAnimation, value: configuration.isPressed)
       .animation(ToolbarConstants.springAnimation, value: isHovered)
@@ -144,27 +196,19 @@ struct RecordButtonStyle: ButtonStyle {
 // MARK: - Cancel Button Style
 
 struct CancelButtonStyle: ButtonStyle {
+  var cornerRadius: CGFloat = ToolbarConstants.buttonCornerRadius
   @State private var isHovered = false
 
   func makeBody(configuration: Configuration) -> some View {
     configuration.label
       .font(.system(size: 13, weight: .semibold))
-      .foregroundColor(.primary.opacity(0.7))
-      .animation(ToolbarConstants.springAnimation, value: isHovered)
+      .foregroundStyle(Color.content.opacity(isHovered ? 1.0 : 0.7))
       .padding(.horizontal, 14)
       .frame(height: ToolbarConstants.iconButtonSize)
-      .background(
-        RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous)
-            .fill(Color.primary.opacity(0.08))
-      )
-      .overlay(
-        RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous)
-            .strokeBorder(Color.primary.opacity(0.1), lineWidth: 1)
-      )
-      .contentShape(RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous))
-      .scaleEffect(configuration.isPressed ? ToolbarConstants.pressScale : (isHovered ? ToolbarConstants.hoverScale : 1.0))
-      .animation(ToolbarConstants.springAnimation, value: configuration.isPressed)
-      .animation(ToolbarConstants.springAnimation, value: isHovered)
+      .surfaceStyle(cornerRadius: cornerRadius)
+      .scaleEffect(configuration.isPressed ? GlobalConstants.pressScale : (isHovered ? GlobalConstants.hoverScale : 1.0))
+      .animation(GlobalConstants.springAnimation, value: configuration.isPressed)
+      .animation(GlobalConstants.springAnimation, value: isHovered)
       .onHover { isHovered = $0 }
   }
 }

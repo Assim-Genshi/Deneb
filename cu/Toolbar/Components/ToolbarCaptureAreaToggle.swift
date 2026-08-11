@@ -41,7 +41,7 @@ struct ToolbarCaptureAreaToggle: View {
 
             Image(systemName: item.icon)
               .font(.system(size: ToolbarConstants.iconSize, weight: .semibold))
-              .foregroundColor(isSelected ? accentManager.currentColor : Color.primary.opacity(isHovered ? 1.0 : 0.6))
+              .foregroundStyle(isSelected ? accentManager.currentColor : Color.content.opacity(isHovered ? 1.0 : 0.6))
               .animation(ToolbarConstants.springAnimation, value: isHovered)
           }
           .frame(
@@ -60,14 +60,6 @@ struct ToolbarCaptureAreaToggle: View {
         .accessibilityLabel(item.label)
       }
     }
-    .background(
-      RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous)
-        .fill(Color.primary.opacity(0.08))
-    )
-    .overlay(
-      RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous)
-        .strokeBorder(Color.primary.opacity(0.1), lineWidth: 1)
-    )
-    .clipShape(RoundedRectangle(cornerRadius: ToolbarConstants.buttonCornerRadius, style: .continuous))
+    .surfaceStyle(cornerRadius: ToolbarConstants.buttonCornerRadius)
   }
 }

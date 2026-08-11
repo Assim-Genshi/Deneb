@@ -30,7 +30,7 @@ struct PreferencesSettingRow<Content: View>: View {
             // Icon container
             ZStack {
                 RoundedRectangle(cornerRadius: 7, style: .continuous)
-                    .fill(Color.primary.opacity(0.06))
+                    .fill(Color.content.opacity(0.06))
                     .frame(width: 28, height: 28)
 
                 Image(systemName: icon)
@@ -42,12 +42,12 @@ struct PreferencesSettingRow<Content: View>: View {
             VStack(alignment: .leading, spacing: 2) {
                 Text(title)
                     .font(.system(size: 13, weight: .medium))
-                    .foregroundColor(.primary)
+                    .foregroundColor(.content)
 
                 if let description {
                     Text(description)
                         .font(.system(size: 11))
-                        .foregroundColor(.secondary)
+                        .foregroundColor(.secondaryContent)
                         .fixedSize(horizontal: false, vertical: true)
                 }
             }

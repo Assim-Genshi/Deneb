@@ -90,13 +90,17 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
                 RecordingCoordinator.shared.startRecording(from: window)
             }
         }
-        window.onCancel = {
+        window.onCancel = { [weak window] in
             if ScreenRecordingManager.shared.state.isRecordingOrPaused {
                 Task {
                   _ = await ScreenRecordingManager.shared.stopRecording()
+                  window?.orderOut(nil)
+                  window?.state.isRecording = false
+                  window?.state.isPaused = false
+                  window?.state.elapsedTime = 0
                 }
             } else {
-                window.orderOut(nil)
+                window?.orderOut(nil)
             }
         }
 

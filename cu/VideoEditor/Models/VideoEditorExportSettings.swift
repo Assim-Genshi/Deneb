@@ -2,35 +2,406 @@
 //  VideoEditorExportSettings.swift
 //  cu
 //
-//  Export settings, background canvas styling, and dimension presets
+//  Export configuration models for video editor
 //
 
-import CoreGraphics
+import AVFoundation
 import Foundation
-import SwiftUI
 
-public enum ExportPreset: String, CaseIterable, Identifiable, Codable {
-  case k4 = "4K (2160p)"
-  case k1080 = "Full HD (1080p)"
-  case k720 = "HD (720p)"
+public enum VideoEditorExportLayout {
+  private static let minimumEvenDimension = 2
+
+  public static func evenSize(_ size: CGSize) -> CGSize {
+    CGSize(
+      width: CGFloat(evenDimension(for: size.width)),
+      height: CGFloat(evenDimension(for: size.height))
+    )
+  }
+
+  public static func aspectRatioCanvasSize(for naturalSize: CGSize, aspectRatio: CGSize) -> CGSize {
+    guard naturalSize.width > 0,
+          naturalSize.height > 0,
+          aspectRatio.width > 0,
+          aspectRatio.height > 0
+    else {
+      return .zero
+    }
+
+    let naturalShortEdge = min(naturalSize.width, naturalSize.height)
+    let ratioShortEdge = min(aspectRatio.width, aspectRatio.height)
+    let scale = naturalShortEdge / ratioShortEdge
+
+    return evenSize(
+      CGSize(
+        width: aspectRatio.width * scale,
+        height: aspectRatio.height * scale
+      )
+    )
+  }
+
+  public static func aspectFitRect(sourceSize: CGSize, in canvasSize: CGSize) -> CGRect {
+    guard sourceSize.width > 0,
+          sourceSize.height > 0,
+          canvasSize.width > 0,
+          canvasSize.height > 0
+    else {
+      return CGRect(origin: .zero, size: canvasSize)
+    }
+
+    let scale = min(canvasSize.width / sourceSize.width, canvasSize.height / sourceSize.height)
+    let fittedSize = CGSize(
+      width: sourceSize.width * scale,
+      height: sourceSize.height * scale
+    )
+
+    return CGRect(
+      x: (canvasSize.width - fittedSize.width) / 2,
+      y: (canvasSize.height - fittedSize.height) / 2,
+      width: fittedSize.width,
+      height: fittedSize.height
+    )
+  }
+
+  public static func aspectRatioString(for size: CGSize) -> String? {
+    let width = Int(size.width.rounded())
+    let height = Int(size.height.rounded())
+    guard width > 0, height > 0 else { return nil }
+
+    let divisor = gcd(width, height)
+    guard divisor > 0 else { return nil }
+
+    return "\(width / divisor):\(height / divisor)"
+  }
+
+  private static func evenDimension(for value: CGFloat) -> Int {
+    let rounded = max(Int(value.rounded()), minimumEvenDimension)
+    let evenValue = rounded - (rounded % 2)
+    return max(evenValue, minimumEvenDimension)
+  }
+
+  private static func gcd(_ a: Int, _ b: Int) -> Int {
+    var x = abs(a)
+    var y = abs(b)
+
+    while y != 0 {
+      let remainder = x % y
+      x = y
+      y = remainder
+    }
+
+    return max(x, 1)
+  }
+}
+
+// MARK: - Export Quality
+
+public enum ExportQuality: String, CaseIterable, Identifiable, Codable {
+  case low = "Low"
+  case medium = "Medium"
+  case high = "High"
 
   public var id: String { rawValue }
 
-  public var dimensions: CGSize {
+  public var localizedLabel: String {
     switch self {
-    case .k4: return CGSize(width: 3840, height: 2160)
-    case .k1080: return CGSize(width: 1920, height: 1080)
-    case .k720: return CGSize(width: 1280, height: 720)
+    case .low: L10n.Common.low
+    case .medium: L10n.Common.medium
+    case .high: L10n.Common.high
+    }
+  }
+
+  public var exportPreset: String {
+    switch self {
+    case .low: AVAssetExportPresetMediumQuality
+    case .medium: AVAssetExportPresetHighestQuality
+    case .high: AVAssetExportPresetHighestQuality
+    }
+  }
+
+  public var bitrateMultiplier: Float {
+    switch self {
+    case .low: 0.3
+    case .medium: 0.6
+    case .high: 1.0
     }
   }
 }
 
-public struct VideoEditorExportSettings: Codable, Equatable, Sendable {
-  public var preset: ExportPreset = .k1080
-  public var padding: CGFloat = 40.0 // Padding around video in exported frame
-  public var cornerRadius: CGFloat = 16.0 // Video corner radius
-  public var shadowRadius: CGFloat = 20.0 // Video drop shadow radius
-  public var shadowOpacity: Double = 0.35 // Video drop shadow opacity
+// MARK: - Audio Export Mode
+
+public enum AudioExportMode: String, CaseIterable, Identifiable, Codable {
+  case keep = "Keep Original"
+  case mute = "Mute"
+  case custom = "Custom Volume"
+
+  public var id: String { rawValue }
+
+  public var localizedLabel: String {
+    switch self {
+    case .keep: L10n.VideoEditor.keepOriginal
+    case .mute: L10n.VideoEditor.mute
+    case .custom: L10n.VideoEditor.customVolume
+    }
+  }
+
+  public var icon: String {
+    switch self {
+    case .keep: "speaker.wave.2"
+    case .mute: "speaker.slash"
+    case .custom: "slider.horizontal.3"
+    }
+  }
+}
+
+// MARK: - Audio Track Roles
+
+public enum VideoEditorAudioTrackRole: Equatable, Identifiable {
+  case mixed
+  case systemAudio
+  case microphone
+  case additional(Int)
+
+  public var id: String {
+    switch self {
+    case .mixed: "mixed"
+    case .systemAudio: "systemAudio"
+    case .microphone: "microphone"
+    case .additional(let index): "additional-\(index)"
+    }
+  }
+
+  public var localizedLabel: String {
+    switch self {
+    case .mixed: L10n.VideoEditor.audioVolume
+    case .systemAudio: L10n.VideoEditor.systemAudio
+    case .microphone: L10n.VideoEditor.microphoneAudio
+    case .additional(let index): L10n.VideoEditor.additionalAudioTrack(index)
+    }
+  }
+
+  public var compactLabel: String {
+    switch self {
+    case .mixed: L10n.VideoEditor.audioVolume
+    case .systemAudio: L10n.VideoEditor.systemAudioShort
+    case .microphone: L10n.VideoEditor.microphoneAudioShort
+    case .additional(let index): L10n.VideoEditor.additionalAudioTrackShort(index)
+    }
+  }
+
+  public var icon: String {
+    switch self {
+    case .mixed: "speaker.wave.2"
+    case .systemAudio: "desktopcomputer"
+    case .microphone: "mic"
+    case .additional: "waveform"
+    }
+  }
+
+  public static func roles(forAudioTrackCount count: Int) -> [VideoEditorAudioTrackRole] {
+    guard count > 0 else { return [] }
+    guard count > 1 else { return [.mixed] }
+
+    return (0 ..< count).map { index in
+      switch index {
+      case 0: .systemAudio
+      case 1: .microphone
+      default: .additional(index + 1)
+      }
+    }
+  }
+}
+
+public enum VideoEditorAudioMixFactory {
+  public static func makeAudioMix(
+    for audioTracks: [AVAssetTrack],
+    settings: ExportSettings,
+    roles: [VideoEditorAudioTrackRole] = []
+  ) -> AVMutableAudioMix? {
+    guard settings.audioMode == .custom else { return nil }
+    guard !audioTracks.isEmpty else { return nil }
+
+    let resolvedRoles: [VideoEditorAudioTrackRole] = if roles.count == audioTracks.count {
+      roles
+    } else {
+      VideoEditorAudioTrackRole.roles(forAudioTrackCount: audioTracks.count)
+    }
+    let mix = AVMutableAudioMix()
+    mix.inputParameters = zip(audioTracks, resolvedRoles).map { audioTrack, role in
+      let params = AVMutableAudioMixInputParameters(track: audioTrack)
+      params.setVolume(settings.effectiveVolume(for: role), at: .zero)
+      return params
+    }
+    return mix
+  }
+}
+
+// MARK: - Export Dimensions
+
+public enum ExportDimensionPreset: String, CaseIterable, Identifiable, Codable {
+  case original = "Original"
+  case ratio1x1 = "1:1"
+  case ratio4x3 = "4:3"
+  case ratio3x4 = "3:4"
+  case ratio3x2 = "3:2"
+  case ratio2x3 = "2:3"
+  case ratio16x9 = "16:9"
+  case ratio9x16 = "9:16"
+  case percent90 = "90%"
+  case percent80 = "80%"
+  case percent60 = "60%"
+  case percent50 = "50%"
+  case percent40 = "40%"
+  case percent30 = "30%"
+  case percent20 = "20%"
+  case custom = "Custom"
+
+  public var id: String { rawValue }
+
+  public static let aspectRatioPresets: [ExportDimensionPreset] = [
+    .ratio1x1,
+    .ratio4x3,
+    .ratio3x4,
+    .ratio3x2,
+    .ratio2x3,
+    .ratio16x9,
+    .ratio9x16,
+  ]
+
+  public var scaleFactor: CGFloat? {
+    switch self {
+    case .percent90: 0.90
+    case .percent80: 0.80
+    case .percent60: 0.60
+    case .percent50: 0.50
+    case .percent40: 0.40
+    case .percent30: 0.30
+    case .percent20: 0.20
+    default: nil
+    }
+  }
+
+  public var aspectRatio: CGSize? {
+    switch self {
+    case .ratio1x1: CGSize(width: 1, height: 1)
+    case .ratio4x3: CGSize(width: 4, height: 3)
+    case .ratio3x4: CGSize(width: 3, height: 4)
+    case .ratio3x2: CGSize(width: 3, height: 2)
+    case .ratio2x3: CGSize(width: 2, height: 3)
+    case .ratio16x9: CGSize(width: 16, height: 9)
+    case .ratio9x16: CGSize(width: 9, height: 16)
+    default: nil
+    }
+  }
+
+  public var isAspectRatioPreset: Bool { aspectRatio != nil }
+
+  public func displayLabel(for naturalSize: CGSize) -> String {
+    guard naturalSize.width > 0, naturalSize.height > 0 else { return rawValue }
+
+    switch self {
+    case .original:
+      return L10n.VideoEditor.originalDimensionsLabel(Int(naturalSize.width), Int(naturalSize.height))
+    case .ratio1x1, .ratio4x3, .ratio3x4, .ratio3x2, .ratio2x3, .ratio16x9, .ratio9x16:
+      guard let aspectRatio else { return rawValue }
+      let size = VideoEditorExportLayout.aspectRatioCanvasSize(for: naturalSize, aspectRatio: aspectRatio)
+      return "\(rawValue) (\(Int(size.width))×\(Int(size.height)))"
+    case .percent90, .percent80, .percent60, .percent50, .percent40, .percent30, .percent20:
+      guard let scale = scaleFactor else { return rawValue }
+      let size = VideoEditorExportLayout.evenSize(CGSize(width: naturalSize.width * scale, height: naturalSize.height * scale))
+      return "\(rawValue) (\(Int(size.width))×\(Int(size.height)))"
+    case .custom:
+      return L10n.Common.custom
+    }
+  }
+}
+
+// MARK: - Export Settings Container
+
+public struct ExportSettings: Equatable, Codable {
+  public static let minimumAudioVolume: Float = 0
+  public static let maximumAudioVolume: Float = 2
+
+  public var quality: ExportQuality = .high
+  public var dimensionPreset: ExportDimensionPreset = .original
+  public var customWidth: Int = 1920
+  public var customHeight: Int = 1080
+  public var aspectRatioLocked: Bool = true
+  public var audioMode: AudioExportMode = .keep
+  public var audioVolume: Float = 1.0
+  public var systemAudioVolume: Float = 1.0
+  public var microphoneAudioVolume: Float = 1.0
 
   public init() {}
+
+  public func exportSize(from naturalSize: CGSize) -> CGSize {
+    switch dimensionPreset {
+    case .original:
+      return naturalSize
+    case .ratio1x1, .ratio4x3, .ratio3x4, .ratio3x2, .ratio2x3, .ratio16x9, .ratio9x16:
+      guard let aspectRatio = dimensionPreset.aspectRatio else { return naturalSize }
+      return VideoEditorExportLayout.aspectRatioCanvasSize(for: naturalSize, aspectRatio: aspectRatio)
+    case .percent90, .percent80, .percent60, .percent50, .percent40, .percent30, .percent20:
+      guard let scale = dimensionPreset.scaleFactor else { return naturalSize }
+      return VideoEditorExportLayout.evenSize(CGSize(width: naturalSize.width * scale, height: naturalSize.height * scale))
+    case .custom:
+      return VideoEditorExportLayout.evenSize(CGSize(width: customWidth, height: customHeight))
+    }
+  }
+
+  public func videoContentRect(from naturalSize: CGSize) -> CGRect {
+    VideoEditorExportLayout.aspectFitRect(sourceSize: naturalSize, in: exportSize(from: naturalSize))
+  }
+
+  public func aspectRatioString(from naturalSize: CGSize) -> String? {
+    VideoEditorExportLayout.aspectRatioString(for: exportSize(from: naturalSize))
+  }
+
+  public var shouldIncludeAudio: Bool {
+    audioMode != .mute
+  }
+
+  public var effectiveVolume: Float {
+    effectiveVolume(for: .mixed)
+  }
+
+  public func audioVolume(for role: VideoEditorAudioTrackRole) -> Float {
+    switch role {
+    case .mixed, .additional: Self.clampedAudioVolume(audioVolume)
+    case .systemAudio: Self.clampedAudioVolume(systemAudioVolume)
+    case .microphone: Self.clampedAudioVolume(microphoneAudioVolume)
+    }
+  }
+
+  public func effectiveVolume(for role: VideoEditorAudioTrackRole) -> Float {
+    switch audioMode {
+    case .keep: 1.0
+    case .mute: 0.0
+    case .custom: audioVolume(for: role)
+    }
+  }
+
+  public mutating func setAudioVolume(_ volume: Float, for role: VideoEditorAudioTrackRole) {
+    let clampedVolume = Self.clampedAudioVolume(volume)
+    switch role {
+    case .mixed, .additional: audioVolume = clampedVolume
+    case .systemAudio: systemAudioVolume = clampedVolume
+    case .microphone: microphoneAudioVolume = clampedVolume
+    }
+  }
+
+  public mutating func muteAllAudioVolumes() {
+    audioVolume = 0
+    systemAudioVolume = 0
+    microphoneAudioVolume = 0
+  }
+
+  public mutating func resetMutedAudioVolumesToDefault() {
+    if audioVolume == 0 { audioVolume = 1.0 }
+    if systemAudioVolume == 0 { systemAudioVolume = 1.0 }
+    if microphoneAudioVolume == 0 { microphoneAudioVolume = 1.0 }
+  }
+
+  private static func clampedAudioVolume(_ volume: Float) -> Float {
+    min(max(volume, minimumAudioVolume), maximumAudioVolume)
+  }
 }
